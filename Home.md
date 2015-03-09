@@ -1,1 +1,1 @@
-Welcome to the bnfinder wiki!
+More info is to come soon!
